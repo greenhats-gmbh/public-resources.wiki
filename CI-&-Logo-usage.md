@@ -1,4 +1,4 @@
-**Verwendung der Greenhats-Unternehmensidentität: Einhaltung und Genehmigungen – Übersicht**
+**Verwendung der Greenhats-Unternehmensidentität: Einhaltung und Genehmigungen**
 
 ## Einleitung
 
