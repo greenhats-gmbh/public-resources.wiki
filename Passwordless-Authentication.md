@@ -37,7 +37,7 @@ Fügen Sie die Absender-E-Mail-Adresse noreply@auth.greenhats.com zu Ihrer Liste
 Whitelisten Sie die Domain auth.greenhats.com, um sicherzustellen, dass E-Mails von dieser Domain nicht als bösartig eingestuft oder blockiert werden.
 
 ### Link Whitelisting
-Stellen Sie sicher, dass Link-Filter, Link-Inspection oder ähnlich funktionierende Systeme in Ihrem Netzwerk oder E-Mail-Clients die Links zu den Domains training.greenhats.com und tech.greenhats.com nicht vorab scannen oder überprüfen. Dadurch wird sichergestellt, dass die Links gültig bleiben und zur Anmeldung genutzt werden können.
+Stellen Sie sicher, dass Link-Filter, Link-Inspection oder ähnlich funktionierende Systeme in Ihrem Netzwerk oder E-Mail-Clients die Links zu den Domains training.greenhats.com und tech.greenhats.com als vertrauenswürdig einstufen. Ein automatischer Scan / Besuch der Login-Links durch eine Software hat keinen Einfluss auf die Gültigkeit. Erst nach Bestätigung durch einen erneuten Klick erfolgt der eigentliche Login.
 
 ### IP Whitelisting
 Kunden können auch IP Whitelisting in Betracht ziehen, um eine noch sicherere Methode des E-Mail-Empfangs zu nutzen. Dabei wird die Absender-IP-Adresse 198.244.61.235 als vertrauenswürdige IP-Adresse in die entsprechende Firewall oder den E-Mail-Server eingetragen. Damit wird sichergestellt, dass E-Mails von dieser IP-Adresse immer zugestellt werden und nicht durch andere Sicherheitsmaßnahmen blockiert werden.
