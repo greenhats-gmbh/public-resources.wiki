@@ -1,4 +1,5 @@
-# Verwendung der Greenhats-Unternehmensidentität: Einhaltung und Genehmigungen – Übersicht
+**Verwendung der Greenhats-Unternehmensidentität: Einhaltung und Genehmigungen – Übersicht**
+
 ## Einleitung
 
 Die Corporate Identity (CI) von greenhats steht für die Vision und die Werte des Unternehmens und verkörpert einen strategischen Ansatz in allen Kommunikationsbereichen. In diesem Artikel werden die ordnungsgemäßen Verwendungsprotokolle für die CI von greenhats erläutert und die Notwendigkeit einer Genehmigung sowie die strikte Einhaltung der bereitgestellten Richtlinien hervorgehoben.
