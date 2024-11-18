@@ -20,8 +20,8 @@ Größe und Klarheit: Halten Sie sich an die Richtlinien für Mindestgröße und
 
 ### Farbpalette
 
-Primary and Secondary Colors: Use designated colors to maintain brand consistency.
-Application: Follow the guideline examples for appropriate color usage.
+Primary and Secondary Colors: Verwenden Sie bestimmte Farben, um die Markenkonsistenz zu wahren.
+Application: Folgen Sie den Beispielen im Brandguide für eine angemessene Farbverwendung.
 
 ### Typography
 
