@@ -20,8 +20,7 @@ Größe und Klarheit: Halten Sie sich an die Richtlinien für Mindestgröße und
 
 ### Farbpalette
 
-Primary and Secondary Colors: Verwenden Sie bestimmte Farben, um die Markenkonsistenz zu wahren.
-Application: Folgen Sie den Beispielen im Brandguide für eine angemessene Farbverwendung.
+Alle erlaubten Farben und Anwendungsbeispiele sind im Brand Guide aufgeführt. Die Verwendung anderer Farben auf oder um das Logo ist nicht erlaubt.
 
 ### Typography
 
