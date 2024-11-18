@@ -31,7 +31,7 @@ Hierarchie und Ausrichtung: Sorgen Sie durch eine angemessene typografische Hier
 Nutzungsberechtigungen und -beschränkungen
 
 ### Rechtliches
-Für jegliche Verwendung der CI ist die Genehmigung des Greenhats-Markenmanagementteams erforderlich. Die nicht autorisierte Verwendung oder Abweichung von den Richtlinien ist strengstens untersagt, um eine kontrollierte Darstellung zu gewährleisten und Missbrauch zu verhindern.
+Für jegliche Verwendung der CI ist die Genehmigung des greenhats-Markenmanagementteams erforderlich. Die nicht autorisierte Verwendung oder Abweichung von den Richtlinien ist strengstens untersagt, um eine kontrollierte Darstellung zu gewährleisten und Missbrauch zu verhindern.
 
 ## Ressourcen für die Einhaltung von Vorschriften
 Die Einhaltung der CI-Richtlinien von greenhats ist für die Wahrung der Markenintegrität und die Effektivität der Kommunikation von entscheidender Bedeutung. Für Genehmigungen oder weitere Anfragen wenden Sie sich bitte an das greenhats-Markenmanagementteam.
