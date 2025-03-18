@@ -1,45 +1,45 @@
-**Verwendung der greenhats-Unternehmensidentität: Einhaltung und Guidelines**
+**Use of the greenhats corporate identity: compliance and guidelines**
 
-## Einleitung
+## Introduction
 
-Die Corporate Identity (CI) von greenhats steht für die Vision und die Werte des Unternehmens und verkörpert einen strategischen Ansatz in allen Kommunikationsbereichen. In diesem Artikel werden die ordnungsgemäßen Verwendungsprotokolle für die CI von greenhats erläutert und die Notwendigkeit einer Genehmigung sowie die strikte Einhaltung der bereitgestellten Richtlinien hervorgehoben.
+The greenhats corporate identity (CI) represents the vision and values of the organisation and embodies a strategic approach in all areas of communication. This article explains the proper usage protocols for greenhats' CI and emphasises the need for approval and strict adherence to the guidelines provided.
 
-## Bedeutung der CI
+## Importance of the CI
 
-Das CI von greenhats geht über die visuelle Ästhetik hinaus und spielt eine entscheidende Rolle in der kohärenten Kommunikationsstrategie der Marke. Die Einhaltung dieser Richtlinien gewährleistet eine konsequente Stärkung der Werte und Visionen von greenhats, was für den Aufbau von Vertrauen und Anerkennung von entscheidender Bedeutung ist.
+The greenhats CI goes beyond visual aesthetics and plays a crucial role in the brand's cohesive communication strategy. Adherence to these guidelines ensures consistent reinforcement of greenhats' values and vision, which is critical to building trust and recognition.
 
-## Schlüsselelemente der CI
+## Key elements of the CI
 
 ### Logo
 
-Konsistenz: Das Logo darf in Bezug auf Anordnung, Farbe oder Zusammensetzung nicht verändert werden.
+Consistency: The logo must not be changed in terms of arrangement, colour or composition.
 
-Platzierung: Eine bestimmte Positionierung gewährleistet die Einheitlichkeit in verschiedenen Medien.
+Placement: Specific positioning ensures consistency across different media.
 
-Größe und Klarheit: Halten Sie sich an die Richtlinien für Mindestgröße und Freiraum, um die Wirkung des Logos zu erhalten.
+Size and clarity: Adhere to minimum size and clearance guidelines to maintain the impact of the logo.
 
-### Farbpalette
+### Colour palette
 
-Alle erlaubten Farben und Anwendungsbeispiele sind im Brand Guide aufgeführt. Die Verwendung anderer Farben auf oder um das Logo ist nicht erlaubt.
+All permitted colours and examples of use are listed in the Brand Guide. The use of other colours on or around the logo is not permitted.
 
 ### Typography
 
-Verwendung von Schriftarten: Für alle Markeninhalte ist die Schriftart „Inter“ zu verwenden, um Einheitlichkeit zu gewährleisten.
+Use of fonts: The ‘Inter’ font must be used for all brand content to ensure consistency.
 
-Hierarchie und Ausrichtung: Sorgen Sie durch eine angemessene typografische Hierarchie für Klarheit und eine effektive Kommunikation.
-Nutzungsberechtigungen und -beschränkungen
+Hierarchy and alignment: Ensure clarity and effective communication through appropriate typographic hierarchy.
+Authorisations and restrictions of use
 
-### Rechtliches
-Für jegliche Verwendung der CI ist die Genehmigung des greenhats-Markenmanagementteams erforderlich. Die nicht autorisierte Verwendung oder Abweichung von den Richtlinien ist strengstens untersagt, um eine kontrollierte Darstellung zu gewährleisten und Missbrauch zu verhindern.
+### Legal
+Authorisation from the greenhats brand management team is required for any use of the CI. Unauthorised use or deviation from the guidelines is strictly prohibited to ensure controlled display and prevent misuse.
 
-## Ressourcen für die Einhaltung von Vorschriften
-Die Einhaltung der CI-Richtlinien von greenhats ist für die Wahrung der Markenintegrität und die Effektivität der Kommunikation von entscheidender Bedeutung. Für Genehmigungen oder weitere Anfragen wenden Sie sich bitte an das greenhats-Markenmanagementteam.
+## Resources for compliance
+Compliance with greenhats CI guidelines is critical to maintaining brand integrity and communication effectiveness. For approvals or further enquiries, please contact the greenhats brand management team.
 
-Brand Guidelines PDF: Dieses Dokument steht zum Download zur Verfügung und ist für das Verständnis der detaillierten Anwendungen der CI von entscheidender Bedeutung: [greenhats_ci.pdf](https://github.com/user-attachments/files/16929599/greenhats_ci.pdf)
+Brand Guidelines PDF: This document is available for download and is critical to understanding the detailed applications of the CI: [greenhats_ci.pdf](https://github.com/user-attachments/files/16929599/greenhats_ci.pdf)
 
-SVG-Grafiken: SVG-Grafiken werden ausschließlich auf persönliche Anfrage übermittelt und sind nicht öffentlich zugänglich.
+SVG graphics: SVG graphics are only provided upon personal request and are not publicly available.
 
-Zugelassene digitale Assets (gerenderte PNG-Dateien) sind über den direkten Download der folgenden Assets zugänglich.
+Authorised digital assets (rendered PNG files) are accessible via direct download of the following assets.
 
 ![brand_version_31](https://github.com/user-attachments/assets/f3865a3c-00d4-4453-ab44-5c60eeee10a5)
 
