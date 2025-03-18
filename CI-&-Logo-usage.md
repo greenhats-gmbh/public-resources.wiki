@@ -41,18 +41,36 @@ SVG graphics: SVG graphics are only provided upon personal request and are not p
 
 Authorised digital assets (rendered PNG files) are accessible via direct download of the following assets.
 
-![brand_version_31](https://github.com/user-attachments/assets/f3865a3c-00d4-4453-ab44-5c60eeee10a5)
+<img width="300" alt="brand_version_31" src="https://github.com/user-attachments/assets/f3865a3c-00d4-4453-ab44-5c60eeee10a5">
 
-<img width="1126" alt="brand_version_19" src="https://github.com/user-attachments/assets/d67477f4-834f-4c80-bf7b-bd60c0951da1">
+<img width="300" alt="brand_version_19" src="https://github.com/user-attachments/assets/d67477f4-834f-4c80-bf7b-bd60c0951da1">
 
-<img width="1126" alt="brand_version_23" src="https://github.com/user-attachments/assets/c30ebd18-be66-4bc1-8f25-fe96aa7fb8bb">
+<img width="300" alt="brand_version_23" src="https://github.com/user-attachments/assets/c30ebd18-be66-4bc1-8f25-fe96aa7fb8bb">
 
-<img width="1126" alt="brand_version_01" src="https://github.com/user-attachments/assets/7142c75d-58a0-475f-af1f-5f49dbf4b1c4">
+<img width="300" alt="brand_version_01" src="https://github.com/user-attachments/assets/7142c75d-58a0-475f-af1f-5f49dbf4b1c4">
 
-<img width="1126" alt="brand_version_05" src="https://github.com/user-attachments/assets/81e68d9e-6e06-4b4a-b966-193b4207fa91">
+<img width="300" alt="brand_version_05" src="https://github.com/user-attachments/assets/81e68d9e-6e06-4b4a-b966-193b4207fa91">
 
-<img width="1126" alt="brand_version_07" src="https://github.com/user-attachments/assets/92dd492b-b15e-4e4f-bcde-9c3155661e94">
+<img width="300" alt="brand_version_07" src="https://github.com/user-attachments/assets/92dd492b-b15e-4e4f-bcde-9c3155661e94">
 
-<img width="1126" alt="brand_version_11" src="https://github.com/user-attachments/assets/8090340a-f20c-471b-8441-dca03a25b2b7">
+<img width="300" alt="brand_version_11" src="https://github.com/user-attachments/assets/8090340a-f20c-471b-8441-dca03a25b2b7">
 
-![avatar_version_01](https://github.com/user-attachments/assets/48bf085a-0f98-41f7-918a-5ea0c7e4c223)
+### Avatar
+
+<img width="300" alt="avatar_version_01" src="https://github.com/user-attachments/assets/48bf085a-0f98-41f7-918a-5ea0c7e4c223">
+
+## The seal
+The seal can be used in conjunction with the appropriate linked URL for the certification (e.g. https://tech.greenhats.com/certificates/xxxxxxxxxx). The following resources can be used as images for the link:
+
+<img width="300" alt="1_orange_white" src="https://github.com/user-attachments/assets/f366c6b7-c19b-466a-a95d-949846730c92">
+<img width="300" alt="1_dark_white" src="https://github.com/user-attachments/assets/d5d56b50-84ca-4780-a532-ee9777687220">
+<img width="300" alt="1_green_white" src="https://github.com/user-attachments/assets/cf8a1046-0e02-4c91-8bf7-261ace4a86b2">
+<img width="300" alt="1" src="https://github.com/user-attachments/assets/f45eb756-171f-4d14-afa1-0be688866bc8">
+<img width="300" alt="6" src="https://github.com/user-attachments/assets/d0318fc4-5bf5-44fe-8086-a932c217e684">
+<img width="300" alt="5" src="https://github.com/user-attachments/assets/2e20f7c4-847e-439b-a3ee-d36f3a02293f">
+<img width="300" alt="4" src="https://github.com/user-attachments/assets/f6894ae7-560f-4ca5-9c53-9b856deaa2b6">
+<img width="300" alt="3" src="https://github.com/user-attachments/assets/c31ec9ce-3bdb-49aa-8d12-c7ef546ffbc2">
+<img width="300" alt="2" src="https://github.com/user-attachments/assets/03b87690-c5f0-4e35-a0e8-c90a504868df">
+
+
+ 
