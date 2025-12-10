@@ -1,4 +1,4 @@
-# Snap information
+# Allgemein
 Ein Snap ist die kleinste, flexibelste Lerneinheit auf unserer Plattform. Snaps sind dafür gemacht, Informationen schnell und gezielt an eine bestimmte Zielgruppe zu verteilen – sei es ein Video, ein Blog-Artikel oder eine kurze Info.
 
 ## Verteilung und Zustellung
