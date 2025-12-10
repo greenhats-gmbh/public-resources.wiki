@@ -13,9 +13,9 @@ Unterstützte Inhalte: Aktuell werden öffentliche Ressourcen wie Links oder int
 Einschränkung: Private Videos oder Bilder können nicht hochgeladen werden. Stellen Sie sicher, dass Ihr Inhalt für die Empfänger zugänglich gehostet ist.
 
 ## Öffentliche Snaps (greenhats Redaktion)
-Galerie: Es gibt öffentlich von der greenhats-Redaktion erstellte Snaps, die in der Galerie mit Themen (Topics) angezeigt werden.
-Interesse an Topics? Schreiben Sie an operations@greenhats.com, um zu einem Topic hinzugefügt zu werden. Sie oder Ihre Kollegen erhalten dann automatisch neue Snaps von greenhats zu diesem Thema.
-Weiterleiten: Sie können öffentliche Snaps auch direkt an Ihre Kollegen weiterleiten.
+* Galerie: Es gibt öffentlich von der greenhats-Redaktion erstellte Snaps, die in der Galerie mit Themen (Topics) angezeigt werden.
+* Interesse an Topics? Schreiben Sie an operations@greenhats.com, um zu einem Topic hinzugefügt zu werden. Sie oder Ihre Kollegen erhalten dann automatisch neue Snaps von greenhats zu diesem Thema.
+* Weiterleiten: Sie können öffentliche Snaps auch direkt an Ihre Kollegen weiterleiten.
 
 ##Tracking und Erinnerungen
 Übersicht: Hier erhalten Sie eine Übersicht, wie viele Kollegen die Snaps abgeschlossen haben.
