@@ -3,10 +3,10 @@ Ein Snap ist die kleinste, flexibelste Lerneinheit auf unserer Plattform. Snaps 
 
 ## Verteilung und Zustellung
 
-Zielgruppe: Verteilen Sie Snaps an einzelne Empfänger, Gruppen oder die gesamte Firma.
-Benachrichtigung: Nach dem Senden erhalten Mitarbeiter sofort eine E-Mail-Benachrichtigung.
-Anzeige: Der Snap wird dem Empfänger direkt nach dem nächsten Login angezeigt.
-Wichtiger Hinweis: Snaps können nur an bestehende Konten verteilt werden. Neue Benutzer sehen keine alten Snaps – es ist wie ein Fingerschnips für relevante, aktuelle Informationen.
+* Zielgruppe: Verteilen Sie Snaps an einzelne Empfänger, Gruppen oder die gesamte Firma.
+* Benachrichtigung: Nach dem Senden erhalten Mitarbeiter sofort eine E-Mail-Benachrichtigung.
+* Anzeige: Der Snap wird dem Empfänger direkt nach dem nächsten Login angezeigt.
+* Wichtiger Hinweis: Snaps können nur an bestehende Konten verteilt werden. Neue Benutzer sehen keine alten Snaps – es ist wie ein Fingerschnips für relevante, aktuelle Informationen.
 
 ## Inhalte und Einschränkungen
 Unterstützte Inhalte: Aktuell werden öffentliche Ressourcen wie Links oder interne Texte unterstützt.
