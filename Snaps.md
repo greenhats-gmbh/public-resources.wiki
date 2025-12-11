@@ -19,7 +19,8 @@ Einschränkung: Private Videos oder Bilder können nicht hochgeladen werden. Ste
 * Galerie: Es gibt öffentlich von der greenhats-Redaktion erstellte Snaps, die in der Galerie mit Themen (Topics) angezeigt werden.
 * Interesse an Topics? Schreiben Sie an operations@greenhats.com, um zu einem Topic hinzugefügt zu werden. Sie oder Ihre Kollegen erhalten dann automatisch neue Snaps von greenhats zu diesem Thema.
 * Weiterleiten: Sie können öffentliche Snaps auch direkt an Ihre Kollegen weiterleiten.
+* Hinweis: greenhats stellt öffentliche Snaps verstärkt in den Kategorien IT, Cybersecurity, Programmierung zur Verfügung und zielt damit verstärkt auf IT-Abteilungen. Allgemeinere Informationen rund um das Thema Awareness werden in Videos, Snacks oder virtuellen Escape Rooms realisiert
 
-##Tracking und Erinnerungen
+## Tracking und Erinnerungen
 Übersicht: Hier erhalten Sie eine Übersicht, wie viele Kollegen die Snaps abgeschlossen haben.
 Erinnerungen: Nicht bearbeitete Snaps werden automatisch und wöchentlich per E-Mail erinnert, solange bis diese bearbeitet oder unter umständen automatisch gelöscht werden.
