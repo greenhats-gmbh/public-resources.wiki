@@ -1,6 +1,9 @@
 # Allgemein
 Ein Snap ist die kleinste, flexibelste Lerneinheit auf unserer Training Plattform. Snaps sind dafür gemacht, Informationen schnell und gezielt an eine bestimmte Zielgruppe zu verteilen – sei es ein Video, ein Blog-Artikel oder eine kurze Info.
 
+## Info-Video
+https://github.com/user-attachments/assets/ce1e69d1-dd5a-43c6-b937-74b4923fa541
+
 ## Verteilung und Zustellung
 
 * Zielgruppe: Verteilen Sie Snaps an einzelne Empfänger, Gruppen oder die gesamte Firma.
