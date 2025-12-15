@@ -22,5 +22,5 @@ Einschränkung: Private Videos oder Bilder können nicht hochgeladen werden. Ste
 * Hinweis: greenhats stellt öffentliche Snaps verstärkt in den Kategorien IT, Cybersecurity, Programmierung zur Verfügung und zielt damit verstärkt auf IT-Abteilungen. Allgemeinere Informationen rund um das Thema Awareness werden in Videos, Snacks oder virtuellen Escape Rooms realisiert
 
 ## Tracking und Erinnerungen
-Übersicht: Hier erhalten Sie eine Übersicht, wie viele Kollegen die Snaps abgeschlossen haben.
+Beim Betrachten eines einzelnen Snaps erhalten Sie eine Übersicht, wie viele Kollegen die Snaps abgeschlossen haben.
 Erinnerungen: Nicht bearbeitete Snaps werden automatisch und wöchentlich per E-Mail erinnert, solange bis diese bearbeitet oder unter umständen automatisch gelöscht werden.
